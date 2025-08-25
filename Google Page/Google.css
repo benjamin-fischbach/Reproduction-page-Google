@@ -1,0 +1,220 @@
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Unlock&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+body {
+        background: #3C3C3C;
+        margin: 0;
+        font-family: 'Segoe UI', Tahoma, sans-serif;
+        font-size: 80%;
+}
+
+header {
+        height: 25vh;
+}
+
+.topnav {
+        display: flex;
+        flex-wrap: nowrap;
+        width: 100%;
+        justify-content: space-between;
+        font-family: 'Roboto';
+        color: #f2f2f2;
+        text-align: center;
+        font-size: 15px;
+}
+
+.topnavleft {
+        display: flex;
+        justify-content: space-evenly;
+        cursor: pointer;
+        padding: 20px 20px 0px;
+        font-weight: bold;
+}
+
+#active {
+        color: #99B1E5;
+        border-bottom: solid 2px #99B1E5;
+
+}
+
+.topnavright {
+        display: flex;
+        padding: 0px 10px 0px 0px;
+}
+
+.dots {
+        opacity: 75%;
+        display: flex;
+        align-self: center;
+        background-color: #0000;
+        border-radius: 50%;
+        padding: 10px 10px;
+        max-width: 20px;
+        height: 20px;
+        cursor: pointer;
+}
+
+.dots:hover {
+        background-color: rgba(255, 255, 255, 0.1);
+}
+
+.btn-A {
+        background-color: #00897B;
+        border: solid 4px #3C3C3C;
+        color: white;
+        padding: 5px 10px;
+        text-align: center;
+        text-decoration: none;
+        display: inline-block;
+        font-size: 20px;
+        margin: 4px 4px;
+        border-radius: 50%;
+        cursor: pointer;
+
+}
+
+.btn-A:hover {
+        border: solid 4px rgba(70, 70, 70, 0.2);
+}
+
+.btn {
+        padding-left: 10px;
+        padding-right: 10px;
+}
+
+main {
+        display: flex;
+        flex-direction: column;
+        font-family: "Plus Jakarta Sans", sans-serif;
+        font-weight: thin;
+        font-size: 30px;
+        color: white;
+        text-align: center;
+        padding: 0%;
+        height: 70vh;
+}
+
+.srch-btn {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+
+        #srch {
+                background-color: rgba(0, 0, 0, 0.2);
+                border-radius: 5px;
+                color: white;
+                cursor: pointer;
+                font-size: 16px;
+                margin: 4px 2px;
+                padding: 10px 30px 10px 30px;
+        }
+
+        #srch:hover {
+                background-color: rgba(255, 255, 255, 0.2);
+                color: #171717;
+        }
+
+        #chance {
+                background-color: rgba(0, 0, 0, 0.2);
+                border-radius: 5px;
+                color: white;
+                cursor: pointer;
+                font-size: 16px;
+                margin: 4px 2px;
+                padding: 10px 30px 10px 30px;
+        }
+
+        #chance:hover {
+                background-color: rgba(255, 255, 255, 0.2);
+                color: #171717;
+        }
+}
+
+.logo {
+        padding: 0%;
+        margin: 50px 0px 0px 0px;
+}
+
+input[type=text] {
+        border-radius: 25px;
+        background: none;
+        border: 1px solid #ffffff;
+        padding: 10px;
+        width: 70vw;
+        height: 25px;
+        font-size: 20px;
+        color: white;
+        background-image: url(magnifying-glass-svgrepo-com.png);
+        background-repeat: no-repeat;
+        background-position: left 2% center;
+        padding-left: 40px;
+        padding-top: 0%;
+        margin: 5px;
+
+}
+
+footer {
+        background-color: #171717;
+        color: white;
+        font-weight: bold;
+        opacity: 75%;
+        height: 25vh;
+        width: 100vw;
+        position: fixed;
+
+        .bottom-menu {
+                display: flex;
+                flex-wrap: wrap;
+                justify-items: center;
+                justify-content: space-evenly;
+        }
+}
+
+.country {
+        border-bottom: solid 2px #3C3C3C;
+        padding: 10px;
+
+}
+
+.btn {
+        cursor: pointer;
+}
+
+
+/*VERSION TABLET*/
+@media screen and (min-width: 767px) {
+        main {
+                font-size: 25px;
+        }
+}
+footer {
+                .bottom-menu {
+                        display: flex;
+                        justify-items: center;
+                        justify-content: space-evenly;
+                        padding-top: 10px;
+                        
+                }
+}
+
+
+/*VERSION SCREEN*/
+@media screen and (min-width: 991px) {
+                main {
+                        font-size: 45px;
+                }
+
+                input[type=text] {
+                        width: 55vw;
+                }
+
+                footer {
+                        .bottom-menu {
+                                display: flex;
+                                flex-direction: row;
+                                align-items: flex-end;
+                                justify-content: center;
+                                padding-top: 50px;
+                        }
+                }
+}
